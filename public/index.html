@@ -4,121 +4,1074 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <title>Van Simple — Se laver en van sans plomberie fixe</title>
-  <meta name="description"
-        content="Mon équipement et mes méthodes pour se laver en van sans installation fixe : douche portable et toilette au gant.">
+  <title>Se doucher en van sans installation fixe | Van Simple</title>
 
-  <!-- Page de test : nous retirerons cette ligne avant le lancement SEO. -->
-  <meta name="robots" content="noindex">
+  <meta name="description"
+        content="Mon installation pour me laver en van sans plomberie fixe : douche portable Zooma, jerrican de 25 litres et toilette au gant avec de l’eau tiède.">
+
+  <link rel="canonical"
+        href="https://vansimple.mathis-mur.workers.dev/">
+
+  <meta name="theme-color" content="#24483c">
 
   <style>
-    * { box-sizing: border-box; }
+    :root {
+      --background: #f5f3ed;
+      --surface: #ffffff;
+      --text: #26352e;
+      --muted: #57675e;
+      --green: #24483c;
+      --green-light: #eaf1eb;
+      --border: #dce3da;
+      --radius: 16px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
 
     body {
       margin: 0;
-      background: #f5f3ed;
-      color: #26352e;
-      font-family: system-ui, sans-serif;
-      line-height: 1.7;
-    }
-
-    header {
-      padding: 24px;
-      background: #263f35;
-      color: white;
-    }
-
-    header strong {
-      display: block;
-      max-width: 850px;
-      margin: auto;
-      font-size: 24px;
-    }
-
-    main {
-      max-width: 850px;
-      margin: auto;
-      padding: 45px 24px;
-    }
-
-    h1 {
-      font-size: clamp(30px, 6vw, 48px);
-      line-height: 1.2;
-    }
-
-    section {
-      margin-top: 28px;
-      padding: 24px;
-      background: white;
-      border-radius: 12px;
+      background: var(--background);
+      color: var(--text);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont,
+                   "Segoe UI", sans-serif;
+      font-size: 17px;
+      line-height: 1.75;
     }
 
     a {
-      color: #245b43;
-      text-underline-offset: 3px;
+      color: var(--green);
+      text-underline-offset: 4px;
+    }
+
+    a:hover {
+      text-decoration-thickness: 2px;
+    }
+
+    a:focus-visible,
+    summary:focus-visible {
+      outline: 3px solid #b77920;
+      outline-offset: 5px;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: 12px;
+      top: -100px;
+      padding: 12px;
+      background: white;
+      z-index: 10;
+    }
+
+    .skip-link:focus {
+      top: 12px;
+    }
+
+    .site-header {
+      background: var(--green);
+      color: white;
+      padding: 22px 24px;
+    }
+
+    .header-inner {
+      max-width: 1000px;
+      margin: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      color: white;
+      text-decoration: none;
+      font-size: 25px;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+    }
+
+    .site-header nav {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .site-header nav a {
+      color: white;
+      font-size: 15px;
+    }
+
+    main {
+      max-width: 900px;
+      margin: auto;
+      padding: 44px 24px 64px;
+    }
+
+    .eyebrow {
+      margin: 0 0 12px;
+      color: var(--green);
+      text-transform: uppercase;
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 1.4px;
+    }
+
+    h1 {
+      margin: 0 0 24px;
+      font-size: clamp(32px, 5.5vw, 52px);
+      line-height: 1.13;
+      letter-spacing: -1.3px;
+    }
+
+    h2 {
+      margin: 0 0 18px;
+      font-size: clamp(25px, 4vw, 32px);
+      line-height: 1.25;
+      letter-spacing: -0.5px;
+    }
+
+    h3 {
+      margin: 28px 0 12px;
+      font-size: 22px;
+      line-height: 1.35;
+    }
+
+    p {
+      margin: 0 0 18px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    .intro {
+      font-size: 20px;
+      color: var(--muted);
+    }
+
+    .small {
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    figure {
+      margin: 30px 0;
+    }
+
+    .hero-image {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: var(--radius);
+      background: #eaf1eb;
+    }
+
+    figcaption {
+      margin-top: 10px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .card {
+      margin-top: 28px;
+      padding: 30px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      scroll-margin-top: 24px;
+    }
+
+    .toc {
+      background: var(--green-light);
+    }
+
+    .toc ol {
+      margin-bottom: 0;
+      padding-left: 24px;
+    }
+
+    .note {
+      margin: 22px 0;
+      padding: 18px 20px;
+      background: var(--green-light);
+      border-left: 4px solid var(--green);
+      border-radius: 0 10px 10px 0;
+    }
+
+    .note p:last-child {
+      margin-bottom: 0;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      margin: 20px 0;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 16px;
+    }
+
+    caption {
+      padding-bottom: 12px;
+      text-align: left;
+      font-weight: 700;
+    }
+
+    th,
+    td {
+      padding: 14px;
+      text-align: left;
+      vertical-align: top;
+      border-bottom: 1px solid var(--border);
+    }
+
+    thead {
+      background: var(--green-light);
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+      margin-top: 24px;
+    }
+
+    .product {
+      display: flex;
+      flex-direction: column;
+      padding: 20px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+
+    .product h3 {
+      margin-top: 0;
+      font-size: 20px;
+    }
+
+    .product p {
+      font-size: 15px;
+      flex-grow: 1;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 12px 16px;
+      background: var(--green);
+      color: white;
+      border-radius: 8px;
+      text-align: center;
+      text-decoration: none;
+      font-size: 15px;
+      font-weight: 700;
+    }
+
+    .button:hover {
+      background: #17372c;
+    }
+
+    details {
+      padding: 17px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    details:last-child {
+      border-bottom: 0;
+    }
+
+    summary {
+      cursor: pointer;
+      font-weight: 700;
+    }
+
+    details p {
+      margin: 14px 0 0;
     }
 
     footer {
-      padding: 24px;
+      padding: 30px 24px;
+      background: var(--green);
+      color: white;
       text-align: center;
+    }
+
+    footer a {
+      color: white;
+    }
+
+    footer p {
+      margin: 5px 0;
       font-size: 14px;
+    }
+
+    @media (max-width: 700px) {
+      main {
+        padding: 32px 16px 44px;
+      }
+
+      .card {
+        padding: 22px 18px;
+      }
+
+      .products {
+        grid-template-columns: 1fr;
+      }
+
+      .intro {
+        font-size: 18px;
+      }
+
+      th,
+      td {
+        padding: 10px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
     }
   </style>
 </head>
 
 <body>
-  <header>
-    <strong>Van Simple</strong>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/">Van Simple</a>
+
+      <nav aria-label="Navigation principale">
+        <a href="#materiel">Mon matériel</a>
+        <a href="#toilette-au-gant">Toilette au gant</a>
+        <a href="#questions">Questions</a>
+      </nav>
+    </div>
   </header>
 
-  <main>
-    <h1>Se laver en van sans plomberie fixe</h1>
+  <main id="contenu">
+    <article>
+      <header>
+        <p class="eyebrow">Vie en van · Retour d’expérience</p>
 
-    <p>
-      Mon installation repose sur une douche portable,
-      un jerrican de 25 litres et une alternative au gant
-      quand la météo ou la motivation ne se prêtent pas
-      à une douche.
-    </p>
+        <h1>
+          Se doucher en van sans installation fixe :
+          mon équipement et ma méthode
+        </h1>
 
-    <section>
-      <h2>Mon installation pour la douche</h2>
-      <p>
-        J’utilise une douche portable Zooma dont la pompe
-        passe dans l’ouverture de mon jerrican de 25 litres.
-        Avec mon installation, j’ai mesuré un débit
-        d’environ 3,5 à 4 litres par minute.
-      </p>
-      <p>
-        Je trouve le jet agréable. Mes douches étant
-        généralement courtes, cette réserve me suffit
-        largement pour une douche dans mon usage.
-      </p>
-    </section>
+        <p class="intro">
+          Pour me laver en van sans circuit de plomberie permanent,
+          j’utilise une douche portable, un jerrican de 25 litres
+          et une solution au gant quand la météo ou la motivation
+          ne se prêtent pas à une douche.
+        </p>
 
-    <section>
-      <h2>Mon alternative : la toilette au gant</h2>
-      <p>
-        Je prépare de l’eau tiède dans une bassine pliable
-        et une casserole. J’utilise deux gants :
-        un pour me savonner et un pour me rincer.
-      </p>
-      <p>
-        Au sol, un grand tee-shirt, une serviette microfibre
-        ou plusieurs torchons absorbent les petites gouttes.
-        Ces textiles ne remplacent pas une protection étanche.
-      </p>
-    </section>
+        <p>
+          Mon objectif est simple : pouvoir choisir entre une douche
+          et une toilette rapide, sans devoir aménager une salle de bain
+          complète dans le véhicule.
+        </p>
 
-    <section>
-      <h2>Site en préparation</h2>
-      <p>
-        Le guide complet et les références de mon matériel
-        seront ajoutés prochainement.
-      </p>
-    </section>
+        <p class="small">
+          Cet article décrit mon utilisation personnelle.
+          Les liens Amazon présents sur cette page sont actuellement
+          des liens produits ordinaires, non affiliés.
+        </p>
+      </header>
+
+      <figure>
+        <svg class="hero-image"
+             xmlns="http://www.w3.org/2000/svg"
+             viewBox="0 0 1200 675"
+             role="img"
+             aria-labelledby="illustration-title illustration-desc">
+
+          <title id="illustration-title">
+            Illustration d’une douche portable à côté d’un van
+          </title>
+
+          <desc id="illustration-desc">
+            Un van, un jerrican et une douchette reliés par un tuyau.
+            Un bac est placé sous la douchette.
+            Illustration schématique, sans marque.
+          </desc>
+
+          <rect width="1200" height="675" fill="#eaf1eb"/>
+          <circle cx="170" cy="125" r="52" fill="#edca83"/>
+
+          <path d="M0 420 L180 280 L340 420 L520 260
+                   L740 430 L950 290 L1200 420 V675 H0 Z"
+                fill="#d4e0d1"/>
+
+          <path d="M0 475 Q300 410 610 470
+                   T1200 460 V675 H0 Z"
+                fill="#bacdb6"/>
+
+          <ellipse cx="730" cy="570" rx="365" ry="32"
+                   fill="#92aa91" opacity=".35"/>
+
+          <!-- Van -->
+          <path d="M510 275 Q510 240 550 240
+                   H900 Q930 240 945 270
+                   L1030 390 V525 H510 Z"
+                fill="#f8f5eb"
+                stroke="#24483c"
+                stroke-width="7"
+                stroke-linejoin="round"/>
+
+          <path d="M850 275 H899 L970 380 H850 Z"
+                fill="#a7c6ce"
+                stroke="#24483c"
+                stroke-width="6"/>
+
+          <rect x="550" y="278" width="160" height="105" rx="12"
+                fill="#a7c6ce"
+                stroke="#24483c"
+                stroke-width="6"/>
+
+          <rect x="742" y="278" width="75" height="220" rx="10"
+                fill="#e9e5d9"
+                stroke="#24483c"
+                stroke-width="5"/>
+
+          <path d="M762 397 H782"
+                stroke="#24483c"
+                stroke-width="6"
+                stroke-linecap="round"/>
+
+          <path d="M510 475 H1030"
+                stroke="#24483c"
+                stroke-width="6"/>
+
+          <circle cx="615" cy="527" r="49" fill="#26352e"/>
+          <circle cx="615" cy="527" r="23" fill="#c4c9c3"/>
+          <circle cx="935" cy="527" r="49" fill="#26352e"/>
+          <circle cx="935" cy="527" r="23" fill="#c4c9c3"/>
+
+          <!-- Jerrican générique -->
+          <rect x="175" y="427" width="125" height="130" rx="16"
+                fill="#789b80"
+                stroke="#24483c"
+                stroke-width="6"/>
+
+          <path d="M198 427 V403 H258 V427"
+                fill="none"
+                stroke="#24483c"
+                stroke-width="9"
+                stroke-linejoin="round"/>
+
+          <path d="M202 465 L272 526 M272 465 L202 526"
+                stroke="#55795f"
+                stroke-width="7"/>
+
+          <!-- Tuyau : tracé schématique -->
+          <path d="M280 428 C330 390 300 300 370 300
+                   H488"
+                fill="none"
+                stroke="#24483c"
+                stroke-width="9"
+                stroke-linecap="round"/>
+
+          <!-- Support et douchette -->
+          <circle cx="520" cy="320" r="15" fill="#789b80"/>
+
+          <path d="M520 320 H490"
+                stroke="#24483c"
+                stroke-width="7"/>
+
+          <path d="M488 300 L478 333"
+                stroke="#24483c"
+                stroke-width="15"
+                stroke-linecap="round"/>
+
+          <ellipse cx="467" cy="338" rx="24" ry="12"
+                   transform="rotate(20 467 338)"
+                   fill="#a7c6ce"
+                   stroke="#24483c"
+                   stroke-width="5"/>
+
+          <!-- Eau recueillie dans un bac -->
+          <g stroke="#639aa8"
+             stroke-width="4"
+             stroke-dasharray="7 12"
+             stroke-linecap="round">
+            <path d="M450 355 L420 513"/>
+            <path d="M466 357 L457 513"/>
+            <path d="M480 359 L493 513"/>
+          </g>
+
+          <path d="M365 520 H535 L520 555 H380 Z"
+                fill="#dbe7e7"
+                stroke="#24483c"
+                stroke-width="5"
+                stroke-linejoin="round"/>
+        </svg>
+
+        <figcaption>
+          Illustration schématique du principe d’une douche portable
+          à côté d’un van. Ce n’est pas une photo de mon installation.
+        </figcaption>
+      </figure>
+
+      <nav class="card toc" aria-label="Sommaire de l’article">
+        <h2>Dans ce guide</h2>
+        <ol>
+          <li><a href="#materiel">Mon matériel</a></li>
+          <li><a href="#fonctionnement">Comment fonctionne l’installation</a></li>
+          <li><a href="#interieur-exterieur">Dedans ou dehors</a></li>
+          <li><a href="#debit">Débit et quantité d’eau</a></li>
+          <li><a href="#eau-tiede">Préparer de l’eau tiède</a></li>
+          <li><a href="#toilette-au-gant">Mon alternative avec deux gants</a></li>
+          <li><a href="#rangement">Eau usée et rangement</a></li>
+          <li><a href="#questions">Questions fréquentes</a></li>
+        </ol>
+      </nav>
+
+      <section class="card" id="materiel">
+        <h2>1. Le matériel que j’utilise</h2>
+
+        <p>
+          Mon installation principale repose sur une douche portable
+          Zooma et un jerrican de 25 litres.
+          <strong>La pompe passe dans l’ouverture de mon jerrican</strong> :
+          je peux donc utiliser ce récipient directement.
+        </p>
+
+        <div class="table-wrap">
+          <table>
+            <caption>Les éléments de mon installation</caption>
+            <thead>
+              <tr>
+                <th scope="col">Matériel</th>
+                <th scope="col">Utilisation</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Douche portable Zooma</td>
+                <td>Faire circuler l’eau vers la douchette.</td>
+              </tr>
+              <tr>
+                <td>Jerrican de 25 litres</td>
+                <td>Stocker l’eau et accueillir la pompe.</td>
+              </tr>
+              <tr>
+                <td>Tuyau de 1,8 m</td>
+                <td>Relier la pompe à la douchette.</td>
+              </tr>
+              <tr>
+                <td>Batterie rechargeable en USB-C</td>
+                <td>Alimenter la pompe ; je la garde au sec.</td>
+              </tr>
+              <tr>
+                <td>Seconde batterie</td>
+                <td>Disposer d’une batterie supplémentaire.</td>
+              </tr>
+              <tr>
+                <td>Porte-douche à ventouse</td>
+                <td>Accrocher la douchette à la paroi extérieure du van.</td>
+              </tr>
+              <tr>
+                <td>Embout alternatif</td>
+                <td>Utiliser le système en mode robinet ou douche.</td>
+              </tr>
+              <tr>
+                <td>Bouilloire</td>
+                <td>Préparer de l’eau tiède lorsque je le souhaite.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="note">
+          <p>
+            <strong>À vérifier avant l’achat :</strong>
+            la compatibilité que je décris concerne mon jerrican.
+            Un autre bidon de 25 litres peut avoir une ouverture différente.
+            Vérifiez aussi les accessoires inclus dans la variante vendue.
+          </p>
+        </div>
+
+        <div class="products">
+          <div class="product">
+            <h3>Douche portable</h3>
+            <p>
+              La référence Zooma que j’utilise
+              pour mon installation.
+            </p>
+            <a class="button"
+               href="https://www.amazon.fr/dp/B08VD72H7T">
+              Voir la douche sur Amazon
+            </a>
+          </div>
+
+          <div class="product">
+            <h3>Jerrican de 25 litres</h3>
+            <p>
+              Le modèle dans lequel passe
+              la pompe de ma douche.
+            </p>
+            <a class="button"
+               href="https://www.amazon.fr/dp/B097H9W4HQ">
+              Voir le jerrican sur Amazon
+            </a>
+          </div>
+
+          <div class="product">
+            <h3>Bouilloire</h3>
+            <p>
+              Le modèle que j’utilise
+              pour préparer de l’eau tiède.
+            </p>
+            <a class="button"
+               href="https://www.amazon.fr/dp/B093BYRMLH">
+              Voir la bouilloire sur Amazon
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="card" id="fonctionnement">
+        <h2>2. Une douche sans plomberie fixe, pas sans pompe</h2>
+
+        <p>
+          La douche possède sa propre pompe immergée.
+          Je la place dans le jerrican et le tuyau conduit
+          l’eau jusqu’à la douchette.
+        </p>
+
+        <p>
+          <strong>
+            Je n’ai donc pas besoin d’une pompe intégrée
+            au circuit d’eau du van pour cette douche.
+          </strong>
+          En revanche, il faut toujours prévoir la réserve d’eau,
+          la batterie et une façon de gérer l’eau après utilisation.
+        </p>
+
+        <p>
+          La batterie se recharge en USB-C et reste hors de l’eau.
+          Pour l’utilisation, la recharge et l’entretien,
+          je respecte les instructions de la notice.
+        </p>
+      </section>
+
+      <section class="card" id="interieur-exterieur">
+        <h2>3. Se doucher à l’extérieur ou à l’intérieur</h2>
+
+        <h3>À l’extérieur du van</h3>
+
+        <p>
+          J’utilise le porte-douche à ventouse pour accrocher
+          la douchette à la paroi extérieure.
+          Avant de commencer, je vérifie que le support tient bien.
+        </p>
+
+        <p>
+          La météo, l’emplacement et mon envie de sortir le matériel
+          influencent mon choix. Il faut également prévoir l’intimité,
+          respecter les règles du lieu et organiser la récupération
+          de l’eau.
+        </p>
+
+        <h3>À l’intérieur du van</h3>
+
+        <p>
+          Le système peut faire partie d’un montage intérieur,
+          mais la douche portable ne protège pas l’habitacle
+          contre les projections.
+        </p>
+
+        <p>
+          <strong>
+            Pour une douche au jet dedans, il faut un dispositif
+            étanche adapté.
+          </strong>
+          Je recommande de prévoir un bac, une protection contre
+          les éclaboussures et un moyen de récupérer l’eau,
+          tout en protégeant les meubles et équipements électriques.
+        </p>
+
+        <div class="note">
+          <p>
+            Un tee-shirt, une serviette ou des torchons ne suffisent
+            pas pour une douche au jet. Je les utilise uniquement
+            pour les petites gouttes de ma toilette au gant.
+          </p>
+        </div>
+      </section>
+
+      <section class="card" id="debit">
+        <h2>4. Mon débit mesuré : 3,5 à 4 litres par minute</h2>
+
+        <p>
+          Avec mon installation, j’ai mesuré un débit d’environ
+          <strong>3,5 à 4 litres par minute</strong>.
+          Je trouve le jet agréable pour me doucher.
+        </p>
+
+        <p>
+          Ce chiffre correspond à ma mesure personnelle.
+          Il ne garantit pas le même résultat dans toutes
+          les configurations.
+        </p>
+
+        <div class="table-wrap">
+          <table>
+            <caption>
+              Quantités estimées à partir du débit que j’ai mesuré
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">Temps d’écoulement</th>
+                <th scope="col">Quantité d’eau estimée</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1 minute</td>
+                <td>3,5 à 4 litres</td>
+              </tr>
+              <tr>
+                <td>2 minutes</td>
+                <td>7 à 8 litres</td>
+              </tr>
+              <tr>
+                <td>3 minutes</td>
+                <td>10,5 à 12 litres</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p>
+          J’utilise surtout cette installation
+          <strong>sur trois saisons, hors hiver</strong>,
+          avec de l’eau à température ambiante
+          ou légèrement réchauffée.
+        </p>
+
+        <p>
+          À cette température, je ne m’attarde généralement
+          pas sous la douche :
+          <strong>
+            mon jerrican de 25 litres me suffit largement
+            pour une douche dans mon usage.
+          </strong>
+        </p>
+
+        <p class="small">
+          Les 25 litres correspondent à la capacité du jerrican,
+          pas à ma consommation par douche.
+          Je n’ai pas encore mesuré la quantité totale
+          que j’utilise du début à la fin.
+        </p>
+      </section>
+
+      <section class="card" id="eau-tiede">
+        <h2>5. Comment je prépare l’eau tiède</h2>
+
+        <p>
+          La douche portable ne chauffe pas elle-même l’eau.
+          Lorsque je souhaite la réchauffer,
+          j’utilise ma bouilloire séparément.
+        </p>
+
+        <ol>
+          <li>Je prépare de l’eau froide dans le récipient.</li>
+          <li>J’ajoute progressivement de l’eau chauffée.</li>
+          <li>Je mélange pour homogénéiser la température.</li>
+          <li>
+            Je vérifie la température avant d’immerger
+            la pompe et de commencer.
+          </li>
+        </ol>
+
+        <p>
+          Je ne verse pas d’eau bouillante directement
+          sur le matériel et je respecte les températures
+          admissibles indiquées dans sa notice.
+        </p>
+
+        <p>
+          Quand les conditions me conviennent,
+          <strong>
+            je me douche simplement avec de l’eau
+            à température ambiante.
+          </strong>
+        </p>
+      </section>
+
+      <section class="card" id="toilette-au-gant">
+        <h2>6. Mon alternative : la toilette avec deux gants</h2>
+
+        <p>
+          Quand il fait mauvais ou que je n’ai pas envie
+          d’installer la douche, je fais une toilette au gant
+          à l’intérieur du van.
+        </p>
+
+        <h3>Mon matériel</h3>
+
+        <ul>
+          <li>Une bassine pliable.</li>
+          <li>Une casserole.</li>
+          <li>Ma bouilloire.</li>
+          <li>Deux gants de toilette.</li>
+          <li>Mon savon bio et biodégradable.</li>
+          <li>Une serviette pour me sécher.</li>
+          <li>
+            Un grand tee-shirt XXXL, une serviette microfibre
+            ou plusieurs torchons pour absorber les petites gouttes.
+          </li>
+        </ul>
+
+        <h3>Deux récipients d’eau tiède</h3>
+
+        <p>
+          Je fais chauffer de l’eau dans la bouilloire,
+          puis j’en verse un peu dans la bassine
+          et dans la casserole.
+        </p>
+
+        <p>
+          J’ajoute de l’eau froide dans chacun des récipients,
+          je mélange et je vérifie que la température
+          est agréable avant de commencer.
+        </p>
+
+        <p>Je garde ensuite :</p>
+
+        <ul>
+          <li>
+            <strong>Un récipient et un gant pour me savonner.</strong>
+          </li>
+          <li>
+            <strong>
+              L’autre récipient et le second gant pour me rincer.
+            </strong>
+          </li>
+        </ul>
+
+        <p>
+          Cette méthode me permet de me laver avec de l’eau tiède
+          sans sortir la douche portable ni installer une cabine.
+        </p>
+
+        <h3>Protéger le sol du van</h3>
+
+        <p>
+          Je pose un grand tee-shirt au sol pour recueillir
+          les petites gouttes. À défaut, une serviette microfibre
+          ou plusieurs torchons peuvent faire l’affaire.
+        </p>
+
+        <p>
+          <strong>Ces textiles ne sont pas étanches.</strong>
+          Si l’humidité risque d’atteindre le plancher,
+          j’ajoute une protection imperméable dessous.
+          Il ne s’agit pas d’un montage pour se doucher au jet.
+        </p>
+
+        <p>
+          Après la toilette, je retire les textiles humides,
+          je vérifie que le sol est sec
+          et je les fais sécher avant de les ranger.
+        </p>
+      </section>
+
+      <section class="card" id="rangement">
+        <h2>7. Savon, eau usée et rangement</h2>
+
+        <h3>Le savon que j’utilise</h3>
+
+        <p>
+          Pour la douche portable comme pour la toilette au gant,
+          j’utilise uniquement un savon bio et biodégradable.
+        </p>
+
+        <p>
+          Pour cette installation, je recommande malgré tout
+          de récupérer l’eau de lavage et de la vider dans
+          un équipement prévu pour les eaux usées.
+          Je ne considère pas la mention « biodégradable »
+          comme une permission de rejeter l’eau dans la nature.
+        </p>
+
+        <h3>Le rangement du matériel</h3>
+
+        <p>
+          Je range ma douche dans le lavabo du van
+          ou dans une pochette dédiée.
+        </p>
+
+        <p>
+          Avant de ranger le matériel, je recommande
+          de le vider et de le laisser sécher conformément
+          à sa notice. La batterie reste à l’abri de l’humidité.
+        </p>
+      </section>
+
+      <section class="card" id="avis">
+        <h2>Mon avis sur cette installation</h2>
+
+        <p>
+          <strong>
+            Pour mon usage sur trois saisons,
+            cette solution me convient.
+          </strong>
+          La douche portable me permet de me laver
+          sans plomberie fixe et mon jerrican suffit
+          pour mes douches généralement courtes.
+        </p>
+
+        <p>
+          Elle ne remplace toutefois pas une salle de bain :
+          la température de l’eau, l’intimité, les projections
+          et l’eau usée restent à gérer séparément.
+        </p>
+
+        <p>
+          Mon approche consiste à garder deux possibilités :
+          <strong>
+            une douche quand les conditions s’y prêtent,
+            et une toilette au gant quand je préfère faire simple.
+          </strong>
+        </p>
+      </section>
+
+      <section class="card" id="questions">
+        <h2>Questions fréquentes</h2>
+
+        <details>
+          <summary>
+            Peut-on se doucher sans pompe à eau intégrée au van ?
+          </summary>
+          <p>
+            Oui, avec mon installation : la douche portable possède
+            sa propre pompe immergée. Ce n’est donc pas une solution
+            sans pompe du tout, mais sans pompe installée
+            dans un circuit de plomberie permanent.
+          </p>
+        </details>
+
+        <details>
+          <summary>La pompe passe-t-elle dans tous les jerricans ?</summary>
+          <p>
+            Je peux seulement confirmer qu’elle passe
+            dans le modèle que j’utilise.
+            Pour un autre récipient, vérifiez les dimensions
+            de l’ouverture et de la pompe.
+          </p>
+        </details>
+
+        <details>
+          <summary>La douche portable chauffe-t-elle l’eau ?</summary>
+          <p>
+            Mon installation ne chauffe pas l’eau avec la douche.
+            J’utilise une bouilloire séparément lorsque je souhaite
+            préparer de l’eau tiède.
+          </p>
+        </details>
+
+        <details>
+          <summary>Combien d’eau faut-il pour une douche ?</summary>
+          <p>
+            J’ai mesuré un débit d’environ 3,5 à 4 litres
+            par minute. La consommation totale dépend
+            du temps d’écoulement et des pauses.
+            Je n’ai pas encore mesuré ma consommation par douche.
+          </p>
+        </details>
+
+        <details>
+          <summary>Le jerrican de 25 litres suffit-il ?</summary>
+          <p>
+            Pour une douche dans mon usage, oui :
+            mes douches sont généralement courtes.
+            Cela ne garantit pas qu’il suffira pour toutes
+            les habitudes ou pour plusieurs personnes.
+          </p>
+        </details>
+
+        <details>
+          <summary>Que faire quand il fait trop froid dehors ?</summary>
+          <p>
+            Je peux choisir ma toilette avec deux gants
+            et de l’eau tiède.
+            Une douche au jet à l’intérieur demande
+            un montage étanche adapté à l’habitacle.
+          </p>
+        </details>
+
+        <details>
+          <summary>Peut-on poser simplement une serviette au sol ?</summary>
+          <p>
+            Pour absorber les petites gouttes d’une toilette au gant,
+            j’utilise un textile, avec une protection imperméable
+            dessous si nécessaire.
+            Une serviette ne remplace pas un bac étanche
+            pour une douche au jet.
+          </p>
+        </details>
+      </section>
+
+      <section class="card" id="a-propos">
+        <h2>À propos de Van Simple</h2>
+
+        <p>
+          Je partage ici mes solutions pratiques
+          pour la vie en van, à partir du matériel
+          et des méthodes que j’utilise.
+        </p>
+
+        <p>
+          Dans cet article, je distingue mes observations
+          personnelles des estimations.
+          L’illustration est un schéma, pas une photographie
+          de mon équipement.
+        </p>
+      </section>
+
+      <section class="card" id="transparence">
+        <h2>Transparence sur les liens</h2>
+
+        <p>
+          Les liens vers Amazon présents sur cette page
+          sont actuellement des liens produits ordinaires.
+          Ils ne sont pas affiliés et ne me rapportent
+          pas de commission.
+        </p>
+
+        <p>
+          Les produits liés correspondent aux références
+          que j’utilise. Avant d’acheter, vérifiez la variante,
+          les accessoires inclus et la compatibilité
+          avec votre propre installation.
+        </p>
+      </section>
+    </article>
   </main>
 
-  <footer>Van Simple — Retour d’expérience personnel.</footer>
+  <footer>
+    <p><strong>Van Simple</strong></p>
+    <p>Des solutions pratiques pour se laver en van.</p>
+    <p>
+      <a href="#a-propos">À propos</a>
+      ·
+      <a href="#transparence">Transparence</a>
+      ·
+      <a href="#contenu">Retour en haut</a>
+    </p>
+  </footer>
 </body>
 </html>
